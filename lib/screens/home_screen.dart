@@ -155,7 +155,7 @@ class _HomeScreenState extends State<HomeScreen> {
                 const _Header(),
                 const SizedBox(height: 24),
                 Text(
-                  'Welcome back!',
+                  'Welcome to StudyMate!',
                   style: Theme.of(context).textTheme.headlineMedium
                       ?.copyWith(fontWeight: FontWeight.w700),
                 ),
